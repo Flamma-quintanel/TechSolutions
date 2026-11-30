@@ -12,10 +12,11 @@ if ($_SESSION["role"] != "admin") {
     exit;
 }
 
+
 include "inc/infos.php";
 require "inc/bdd.php";
 
-$requete = $pdo->query("SELECT prenom, nom, service, role FROM utilisateurs ORDER BY nom");
+$requete = $pdo->query("SELECT id, prenom, nom, service, role FROM utilisateurs ORDER BY nom");
 $utilisateurs = $requete->fetchAll();
 ?>
 <!DOCTYPE html>
@@ -37,6 +38,7 @@ $utilisateurs = $requete->fetchAll();
         <th>Nom</th>
         <th>Service</th>
         <th>Rôle</th>
+        <th>Actions</th>
       </tr>
       <?php foreach ($utilisateurs as $u) { ?>
       <tr>
@@ -44,6 +46,12 @@ $utilisateurs = $requete->fetchAll();
         <td><?php echo $u["nom"]; ?></td>
         <td><?php echo $u["service"]; ?></td>
         <td><?php echo $u["role"]; ?></td>
+          <td>
+          <form action="supprimer.php" method="post">
+            <input type="hidden" name="id" value="<?php echo $u["id"]; ?>">
+            <button type="submit" class="bouton-supprimer">Supprimer</button>
+          </form>
+        </td>
         <td><a href="espace.php">retour à mon espace</a></td>
       </tr>
       <?php } ?>
