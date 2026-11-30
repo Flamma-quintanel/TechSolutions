@@ -32,6 +32,7 @@ $utilisateurs = $requete->fetchAll();
         <p>Bienvenue sur la page de gestion des utilisateurs.</p>
         <p>ici vous pouvez gérer les comptes du personnel</p>
         <p>Nombre de comptes : <?php echo count($utilisateurs); ?></p>
+        <p><a href="ajouter.php">Ajouter un utilisateur</a></p>
         <table>
       <tr>
         <th>Prénom</th>
