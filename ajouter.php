@@ -15,12 +15,13 @@
     <input class="input" type="text" id="service" name="service" required>
   </p>
   <p>
-    <label for="service">service</label><br>
-    <select class="input" id="service" name="role">
+    <label for="role">Rôle</label><br>
+    <select class="input" id="role" name="role">
       <option value="salarié">Salarié</option>
       <option value="admin">Administrateur</option>
     </select>
   </p>
   <p>
-    <button type="submit" class="button">Ajouter le compte</button>
+    <button type="submit" class="button">Créer le compte</button>
+    <p><a href="utilisateurs.php">Retour à la liste des comptes</a></p>
   </p>

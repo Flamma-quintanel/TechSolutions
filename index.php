@@ -37,5 +37,6 @@
         <td width="25%" valign=top>290 euros par mois</td>
         </tr>
 </table> 
-        <?php include "inc/pied.php"; ?>
+<?php include "inc/pied.php"; ?>
+       
 </body>
