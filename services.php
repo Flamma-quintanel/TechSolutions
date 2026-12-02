@@ -12,7 +12,7 @@ $tva = 20;
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-     <title>Services</title>
+     <title>TechSolutions : nos services</title>
      <link rel="stylesheet" href="css/Style.css">
     </head>
    <body>

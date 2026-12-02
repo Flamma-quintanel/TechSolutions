@@ -9,7 +9,7 @@ $equipe = $requete->fetchAll();
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-     <title>Entreprise</title>
+     <title>TechSolutions : l'entreprise</title>
      <link rel="stylesheet" href="css/Style.css"
    </head>
    <body>

@@ -3,11 +3,12 @@
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-     <title>Texte de l'onglet</title>
+     <title>TechSolutions : accueil</title>
      <link rel="stylesheet" href="css/style.css">
    </head>
    <body>
     <?php include "inc/menu.php"; ?>
+
 <p>Nom de l'entreprise :<strong>TechSolutions</strong></p>
 <H1>Accueil</H1>
 <H3>Bienvenue sur notre site</H3>

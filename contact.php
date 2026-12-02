@@ -3,7 +3,7 @@
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-     <title>Contact</title>
+     <title>TechSolutions : contact</title>
      <link rel="stylesheet" href="css/style.css">
    </head>
    <body>
@@ -24,6 +24,24 @@
         <td width="50%" valign=top>9h00 - 12h00</td>
     </tr>
 </table>
- <?php include "inc/pied.php"; ?>
+<p>Pour nous contacter, vous pouvez également utiliser le formulaire ci-dessous :</p>
+<form class="formulaire" action="contact.php" method="post">
+  <p>
+    <label for="nom">Nom</label><br>
+    <input class="input" type="text" id="nom" name="nom" required>
+  </p>
+  <p>
+    <label for="email">Email</label><br>
+    <input class="input" type="email" id="email" name="email" required>
+  </p>
+  <p>
+    <label for="message">Message</label><br>
+    <textarea class="input" id="message" name="message" rows="5" required></textarea>
+  </p>
+  <p>
+    <button type="submit" class="button">Envoyer</button>
+  </p>
+</form>
+<?php include "inc/pied.php"; ?>
 </body>
 </html>
