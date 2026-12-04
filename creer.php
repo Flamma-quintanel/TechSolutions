@@ -7,7 +7,7 @@ if (!isset($_SESSION["id"])) {
     exit;
 }
 if ($_SESSION["role"] != "admin") {
-    header("Location: espace.php");
+    header("Location: espace-salariés.php");
     exit;
 }
 

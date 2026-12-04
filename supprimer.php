@@ -7,7 +7,7 @@ if (!isset($_SESSION["id"])) {
     exit;
 }
 if ($_SESSION["role"] != "admin") {
-    header("Location: espace.php");
+    header("Location: espace-salariés.php");
     exit;
 }
 
@@ -15,6 +15,7 @@ require "inc/bdd.php";
 
 // Le numéro (id) du compte à supprimer arrive par le formulaire caché
 $id = $_POST["id"];
+
 
 $requete = $pdo->prepare("DELETE FROM utilisateurs WHERE id = ?");
 $requete->execute([$id]);

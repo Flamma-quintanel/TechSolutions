@@ -8,7 +8,7 @@ if (!isset($_SESSION["id"])) {
 }
 // ... et, parmi elles, à l'administrateur
 if ($_SESSION["role"] != "admin") {
-    header("Location: espace.php");
+    header("Location: espace-salariés.php");
     exit;
 }
 
@@ -53,7 +53,7 @@ $utilisateurs = $requete->fetchAll();
             <button type="submit" class="bouton-supprimer">Supprimer</button>
           </form>
         </td>
-        <td><a href="espace.php">retour à mon espace</a></td>
       </tr>
       <?php } ?>
     </table>
+     <p><a href="espace-salariés.php">retour à mon espace</a></p>

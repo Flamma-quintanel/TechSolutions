@@ -8,7 +8,7 @@
    </head>
    <body>
     <?php include "inc/menu.php"; ?>
-      <p><h4>Une question ? Appelez-nous</p></h4>
+      <p><h3>Une question ? Appelez-nous</h3></p>
       <p>Nos coordonnées</p>
       <p><strong>Téléphone :</strong> <?php echo $telephone; ?></p>
     <p><strong>Adresse :</strong> <?php echo $adresse; ?></p>
@@ -38,8 +38,8 @@
     <label for="message">Message</label><br>
     <textarea class="input" id="message" name="message" rows="5" required></textarea>
   </p>
-  <p>
-    <button type="submit" class="button">Envoyer</button>
+  <p><p><a href="message.php">Accéder aux messages</a></p>
+    <button type="submit" class="button1">Envoyer</button>
   </p>
 </form>
 <?php include "inc/pied.php"; ?>

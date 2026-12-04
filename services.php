@@ -17,11 +17,15 @@ $tva = 20;
     </head>
    <body>
        <?php include "inc/menu.php"; ?>
+       <H3>Nos services</H3>
+<p><span id="h4">Tout ce dont votre entreprise a besoin</span></p>
+<H3>Ce que nous faisons</H3>
+<p>La maintenance des postes de travail. L'installation et le suivi des réseaux. La sauvegarde des données. L'assistance aux utilisateurs par téléphone.</p>
        <table width="100%" border="1">
         <tr class="gris"> <th width="25%" valign=top>Formule</th>
-        <th width="50%" valign=top>Ce qui est compris</th>
-        <th width="25%" valign=top>Tarif HT</th>
-        <th width="25%" valign=top>Tarif TTC</th>
+        <th width="25%" valign=top>Ce qui est compris</th>
+        <th width="35%" valign=top>Tarif HT</th>
+        <th width="35%" valign=top>Tarif TTC</th>
       </tr>
          <tr>
         <td>Essentiel</td>

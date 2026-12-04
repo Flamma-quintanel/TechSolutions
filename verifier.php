@@ -19,7 +19,7 @@ if ($utilisateur && password_verify($motdepasse, $utilisateur["mot_de_passe"])) 
     $_SESSION["nom"] = $utilisateur["nom"];
     $_SESSION["service"] = $utilisateur["service"];
     $_SESSION["role"] = $utilisateur["role"];
-    header("Location: espace.php");
+    header("Location: espace-salariés.php");
     exit;
 }
 ?>

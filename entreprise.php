@@ -14,7 +14,7 @@ $equipe = $requete->fetchAll();
    </head>
    <body>
      <?php include "inc/menu.php"; ?>
-     <p>Une équipe à votre service depuis <?php echo $creation; ?></p>
+     <p><span id="h4">Une équipe à votre service depuis <?php echo $creation; ?></span></p>
      <p>Nous vous proposons des services de qualité pour la gestion de votre informatique.</p>
     <p>Soit <?php echo $experience; ?> ans d'expérience au service des entreprises de la région.</p>
       <?php foreach ($equipe as $u) { ?>
